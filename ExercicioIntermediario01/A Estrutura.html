@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Exercicio de cores</title>
+        <style>
+            body{
+                font-family: Arial,sans-serif;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                margin: 0;
+                transition: background-color 0.5s;/* deixa a mudança de cor suave*/
+
+            }
+            button {
+                padding: 15px 30px;
+                font-size: 18px;
+                cursor: pointer;
+
+            }
+        </style>
+    </head>
+    <body>
+        <button id="meuBotao">Mudar a cor</button>
+        
+        <script>
+            const botao = document.getElementById("meuBotao");
+            const cores = ["#FF5733","#33FF57","#337FF","#33FFF0"];
+            botao.addEventListener("click",function(){
+                let indice  = Math.floor(Math.random() * cores.length);
+                let corescolhida = cores[indice]
+                document.body.style.backgroundColor= corescolhida;
+            })
+        </script>
+0    </body>
+</html>
